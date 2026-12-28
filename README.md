@@ -12,7 +12,7 @@
 git clone https://github.com/nimishgaikwad456-ops/Low-Power-RISC-V-Processor.git
 ```
 
-<p align="center"><a href="#project-overview">Project overview</a> · <a href="#installation">Installation</a> · <a href="#technologies-used">Technologies used</a> · <a href="#project-structure">Project structure</a> · <a href="#contributing">Contributing</a></p>
+<p align="center"><a href="#project-overview">Project overview</a> · <a href="#installation">Installation</a> · <a href="#technologies-used">Technologies used</a> · <a href="#project-structure">Project structure</a></p>
 
 ## Project overview
 
@@ -50,13 +50,6 @@ cd Low-Power-RISC-V-Processor
 - **Waveforms:** Simulation results.
 - **Power Analysis:** Power estimation results.
 - **Project Report:** Complete project documentation.
-
-## Contributing
-
-1. Fork the repository.
-2. Create a branch for your change.
-3. Commit and push it.
-4. Open a pull request that says what changed and why.
 
 ## Objectives
 
